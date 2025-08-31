@@ -1,0 +1,5 @@
+D:\My work\Hr_helper\HR_Helper\obj\Release\net6.0-windows\win-x64\HR_Helper.csproj.AssemblyReference.cache
+D:\My work\Hr_helper\HR_Helper\obj\Release\net6.0-windows\win-x64\HR_Helper.GeneratedMSBuildEditorConfig.editorconfig
+D:\My work\Hr_helper\HR_Helper\obj\Release\net6.0-windows\win-x64\HR_Helper.AssemblyInfoInputs.cache
+D:\My work\Hr_helper\HR_Helper\obj\Release\net6.0-windows\win-x64\HR_Helper.AssemblyInfo.cs
+D:\My work\Hr_helper\HR_Helper\obj\Release\net6.0-windows\win-x64\HR_Helper.csproj.CoreCompileInputs.cache

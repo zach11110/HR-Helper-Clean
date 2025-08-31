@@ -1,0 +1,6 @@
+This is a placeholder for the application icon.
+Replace this file with a proper .ico file (32x32 or 16x16 pixels recommended).
+You can create an icon using online tools like:
+- https://www.icoconverter.com/
+- https://favicon.io/
+- Or use any icon editor software
